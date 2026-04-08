@@ -1,0 +1,70 @@
+body {
+		font-family: Inter, sans-serif;
+}
+
+.mnt_logo {
+		background-color: black;
+}
+
+.mnt_logo_text {
+		transform: rotate(1deg);
+		font-size: 72px;
+		font-weight: 900;
+		color: white;
+		margin-bottom: -12px;
+}
+
+.mnt_quote {
+		font-weight: 600;
+		font-size: 16px;
+		color: white;
+		margin-bottom: -3px;
+		font-style: italic;
+}
+
+.mnt_quoteattrib {
+		color: gray;
+		font-size: 12px;
+		padding-bottom: 6px;
+		font-style: italic;
+}
+
+.mnt_navbar {
+		background-color: black;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+}
+
+.mnt_navbar a {
+		color: white;
+		text-decoration: none;
+		padding: 6px;
+		font-weight: 700;
+		font-size: 24px;
+}
+
+.mnt_navbar a:hover {
+		font-size: 18px;
+}
+
+.mnt_paraheader {
+		font-weight: 800;
+		color: white;
+}
+
+.mnt_article {
+		background-color: black;
+		color: white;
+		margin: 24px;
+		padding: 12px;
+}
+
+.mnt_article a {
+		color: #4B3491;
+		font-weight: 500;
+}
+
+body {
+		background-color: #4B3491;
+}
