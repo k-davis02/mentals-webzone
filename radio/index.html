@@ -17,10 +17,10 @@
 			<p class="text-center mnt_quoteattrib" id="attText"></p>
             <script src="../quotes.js" async></script>
 		</div>
-		<div class="mnt_navbar">
+		<div class="container"><div class="mnt_navbar">
           <a href="../index.html">home</a>
           <a href="index.html">radio</a>
-        </div>
+        </div></div>
       </header>
     <main>
       <div class="container">
@@ -42,6 +42,15 @@
       <div class="container"><div class="mnt_article">
         <h1 class="mnt_paraheader">technical deets</h1>
           <p>alright so. station's hosted on my home PC using a docker instance of Azuracast, which is then reverse-proxied to radio.heavymental.cc via a static-IP VPS. audio processing is done with Stereo Tool using a custom preset I created specifically for the station. all music/jingle files are in 16bit/44.1khz FLAC (except for Blue Jam as recordings of the series only exist in 192kbps MP3), with each file leveled to the ReplayGain target of -18 LUFS</p>
+      </div></div>
+      <div class="container"><div class="mnt_article">
+        <h1 class="mnt_paraheader">special thanks</h1>
+          <ul>
+            <li>The lovely <a href="https://www.azuracast.com/">AzuraCast</a> maintainers</li>
+            <li>Thimeo, developers of <a href="https://www.thimeo.com/stereo-tool/">Stereo Tool</a></li>
+            <li><a href="https://www.cookdandbombd.co.uk">Cook'd and Bomb'd</a> for archiving every episode of Blue Jam</li>
+            <li>wagwan-piffting-blud over on GitHub for their <a href="https://github.com/wagwan-piffting-blud/EAS_Listener">EAS Listener</a> tool</li>
+          </ul>
       </div></div>
     </main>
   </body>
