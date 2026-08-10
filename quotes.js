@@ -65,10 +65,6 @@ var quotes = [
         att: '"HeShe" by Shiner from "Splay" (1996)',
     },
     {
-        txt: 'I love my Juno!',
-        att: 'Me',
-    },
-    {
         txt: 'Fat bloody fingers are sucking your soul away',
         att: '"Rabbit In Your Headlights" by UNKLE feat. Thom Yorke from "Psyence Fiction" (1998)',
     },
